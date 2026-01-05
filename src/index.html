@@ -5,8 +5,28 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Movie Mania</title>
     <link href="./output.css" rel="stylesheet" />
+    <script type="module" src="./index.js"></script>
   </head>
   <body>
-    <h1 class="text-2xl font-bold">Movie Mania</h1>
+    <div class="flex flex-col align-items: center;">
+      <nav class="bg-black">
+        <h1 class="text-6xl text-white p-2">Movie Mania</h1>
+      </nav>
+      <div class="flex mx-2 p-2 text-center align-items: center;">
+        <div class="card" id="totalMovie">
+          <p>Movies</p>
+        </div>
+        <div class="card" id="avgRating">
+          <p>Average Rating</p>
+        </div>
+        <div class="card" id="totalReview">
+          <p>Total Reveiw</p>
+        </div>
+      </div>
+      <div class="" id="movieListId">
+        <h2 class="text-4xl m-4">Reviews</h2>
+        <ul class="my-2 p-4"></ul>
+      </div>
+    </div>
   </body>
 </html>
